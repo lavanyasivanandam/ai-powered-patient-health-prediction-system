@@ -39,7 +39,7 @@ The system allows healthcare staff to manage patient records through CRUD operat
 
 | Component | Technology |
 |-----------|------------|
-| Frontend | Gradio |
+| Frontend | Streamlit |
 | Backend | Python |
 | Database | SQLite |
 | Machine Learning | Scikit-Learn |
@@ -52,7 +52,7 @@ The system allows healthcare staff to manage patient records through CRUD operat
 
 ```text
 ┌─────────────────────────┐
-│      Gradio UI          │
+│      Streamlit          │
 │-------------------------│
 │ Patient Form            │
 │ CRUD Operations         │
@@ -116,7 +116,7 @@ Before running the application, ensure the following software is installed on yo
 
 The project requires the following Python packages:
 
-- gradio
+- streamlit
 - pandas
 - numpy
 - scikit-learn
